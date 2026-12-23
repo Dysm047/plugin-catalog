@@ -10,6 +10,26 @@
   },
   "plugins": [
     {
+      "id": "me.kuniklo.obs",
+      "version": "4.0.0",
+      "digest": "74fe7d0cd09302595dd094477df71d2e3eac5d4eeeb350763e7031754bea3db4",
+      "url": "https://github.com/Dysm047/plugin-catalog/releases/download/me.kuniklo.obs-v4.0.0/me.kuniklo.obs.kPlugin",
+      "size": 27177,
+      "status": "active",
+      "name": {
+        "en": "OBS Studio",
+        "es": "OBS Studio"
+      },
+      "description": {
+        "en": "Control and react to OBS Studio: scenes, sources, filters, audio, media, streaming and recording. It talks to your OBS through your Kuniklo stream overlay (a browser source in OBS), so it also works without the Helper.",
+        "es": "Controla OBS Studio y reacciona a lo que pasa en él: escenas, fuentes, filtros, audio, medios, directo y grabación. Habla con tu OBS a través de tu overlay de directo de Kuniklo (un origen de navegador en OBS), así que también funciona sin Helper."
+      },
+      "publishedAt": "2026-12-23T00:32:31.050Z",
+      "summary": "Initial plugin",
+      "icon": "plugins/me.kuniklo.obs/icon.svg",
+      "color": "#302e31"
+    },
+    {
       "id": "me.kuniklo.twitch",
       "version": "1.0.0",
       "digest": "1799ba3fcf960a2d1a52c4f88654d4c3517ef9f375eee3ae54f4b003250684d9",

@@ -51,23 +51,24 @@
     },
     {
       "id": "me.kuniklo.twitch",
-      "version": "1.0.0",
-      "digest": "1799ba3fcf960a2d1a52c4f88654d4c3517ef9f375eee3ae54f4b003250684d9",
-      "url": "https://github.com/DaryeDev/plugin-catalog/releases/download/me.kuniklo.twitch-1.0.0/me.kuniklo.twitch-1.0.0.kPlugin",
-      "size": 5190,
+      "version": "2.1.0",
+      "digest": "7d2dc620a2af4df1ebb47c65e26dfb39a5ed2f792e6b20baacf7b46dcf39c66d",
+      "url": "https://github.com/Dysm047/plugin-catalog/releases/download/me.kuniklo.twitch-v2.1.0/me.kuniklo.twitch.kPlugin",
+      "size": 16889,
       "status": "active",
       "name": {
-        "en": "Twitch (mock)",
-        "es": "Twitch (mock)"
+        "en": "Twitch",
+        "es": "Twitch"
       },
       "description": {
-        "en": "Official mock Twitch chat plugin. Pack signature must be listed in the API.",
-        "es": "Plugin oficial mock de chat de Twitch. La firma del pack debe estar en la API."
+        "en": "Official Twitch channel actions and events via the Kuniklo broker.",
+        "es": "Acciones y eventos oficiales de Twitch a través del broker de Kuniklo."
       },
-      "publishedAt": "2026-12-17T05:29:54.761Z",
+      "publishedAt": "2026-12-23T00:33:49.870Z",
       "summary": "Twitch chat for Kuniklo.",
       "category": "integrations",
-      "icon": "plugins/me.kuniklo.twitch/icon.png"
+      "icon": "plugins/me.kuniklo.twitch/icon.svg",
+      "color": "#9146ff"
     }
   ]
 }

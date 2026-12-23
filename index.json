@@ -52,9 +52,9 @@
     {
       "id": "me.kuniklo.twitch",
       "version": "2.1.0",
-      "digest": "7d2dc620a2af4df1ebb47c65e26dfb39a5ed2f792e6b20baacf7b46dcf39c66d",
+      "digest": "fedb717506472aac0ad91a206aca341e7306b8faabf2ec268f84560c596f7487",
       "url": "https://github.com/Dysm047/plugin-catalog/releases/download/me.kuniklo.twitch-v2.1.0/me.kuniklo.twitch.kPlugin",
-      "size": 16889,
+      "size": 16893,
       "status": "active",
       "name": {
         "en": "Twitch",
@@ -64,8 +64,8 @@
         "en": "Official Twitch channel actions and events via the Kuniklo broker.",
         "es": "Acciones y eventos oficiales de Twitch a través del broker de Kuniklo."
       },
-      "publishedAt": "2026-12-23T00:33:49.870Z",
-      "summary": "Twitch chat for Kuniklo.",
+      "publishedAt": "2026-12-23T00:35:01.107Z",
+      "summary": "Initial plugin",
       "category": "integrations",
       "icon": "plugins/me.kuniklo.twitch/icon.svg",
       "color": "#9146ff"

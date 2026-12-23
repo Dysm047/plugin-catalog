@@ -10,6 +10,26 @@
   },
   "plugins": [
     {
+      "id": "me.kuniklo.discord",
+      "version": "3.0.0",
+      "digest": "66b0ca85b11aa884ba49a9c32bcbfd154c763dcf385e5a08400a3bb78e92a905",
+      "url": "https://github.com/Dysm047/plugin-catalog/releases/download/me.kuniklo.discord-v3.0.0/me.kuniklo.discord.kPlugin",
+      "size": 22974,
+      "status": "active",
+      "name": {
+        "en": "Discord",
+        "es": "Discord"
+      },
+      "description": {
+        "en": "Official Discord actions and events via the Kuniklo broker.",
+        "es": "Acciones y eventos oficiales de Discord a través del broker de Kuniklo."
+      },
+      "publishedAt": "2026-12-23T00:32:53.260Z",
+      "summary": "Initial plugin",
+      "icon": "plugins/me.kuniklo.discord/icon.svg",
+      "color": "#5865f2"
+    },
+    {
       "id": "me.kuniklo.obs",
       "version": "4.0.0",
       "digest": "74fe7d0cd09302595dd094477df71d2e3eac5d4eeeb350763e7031754bea3db4",
